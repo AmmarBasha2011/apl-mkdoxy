@@ -1,20 +1,20 @@
 {
-  "name": "mkdoxy",
-  "package": "mkdoxy",
-  "version": "1.0.0",
-  "title": "مكتبة mkdoxy — مكتبة mkdoxy للغة APL للغة APL",
-  "description": "مكتبة mkdoxy للغة APL. كلمات عربية للغة APL تلف حزمة mkdoxy.",
-  "entry": "mkdoxy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mkdoxy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mkdoxy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mkdoxy"
+ "name": "mkdoxy",
+ "package": "mkdoxy",
+ "version": "1.0.0",
+ "title": "مكتبة mkdoxy للغة APL",
+ "description": "مكتبة mkdoxy للغة APL. كلمات عربية للغة APL تلف حزمة mkdoxy.",
+ "entry": "mkdoxy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mkdoxy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mkdoxy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mkdoxy"
 }
