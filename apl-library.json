@@ -3,7 +3,7 @@
  "package": "mkdoxy",
  "version": "1.0.0",
  "title": "مكتبة mkdoxy للغة APL",
- "description": "مكتبة mkdoxy للغة APL. كلمات عربية للغة APL تلف حزمة mkdoxy.",
+ "description": "توليد توثيق بالشيفرة من Doxygen داخل MkDocs بأسماء عربية: سياق المشروع وإضافته.",
  "entry": "mkdoxy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
